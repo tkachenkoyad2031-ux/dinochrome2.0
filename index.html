@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DinoChrome 2.0 🐉</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #1a1a1a;
+            --bg-card: #242424;
+            --text-primary: #ffffff;
+            --text-secondary: #b0b0b0;
+            --accent: #6c63ff;
+            --accent-hover: #7c73ff;
+            --border: #333333;
+            --shadow: rgba(0, 0, 0, 0.7);
+            --green: #4caf50;
+            --gold: #ffd700;
+            --red: #ff4444;
+            --blue: #2196f3;
+            --purple: #9c27b0;
+            --pink: #e91e63;
+            --orange: #ff9800;
+            --teal: #009688;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            width: 100%;
+            max-width: 950px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+            background: var(--bg-secondary);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            background: linear-gradient(135deg, #6c63ff, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .logo .version {
+            font-size: 0.7rem;
+            background: var(--bg-card);
+            padding: 2px 10px;
+            border-radius: 20px;
+            color: var(--text-secondary);
+            -webkit-text-fill-color: var(--text-secondary);
+            border: 1px solid var(--border);
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+            font-size: 1.1rem;
+            flex-wrap: wrap;
+        }
+
+        .stats-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--bg-card);
+            padding: 6px 16px;
+            border-radius: 30px;
+            border: 1px solid var(--border);
+        }
+
+        .stats-item .icon {
+            font-size: 1.3rem;
+        }
+        .stats-item .value {
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+        .stats-item .label {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: scale(1.03);
+            box-shadow: 0 0 20px rgba(108, 99, 255, 0.4);
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: #1a1a1a;
+        }
+        .btn-gold:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+        }
+
+        .btn-green {
+            background: var(--green);
+            color: #fff;
+        }
+        .btn-green:hover {
